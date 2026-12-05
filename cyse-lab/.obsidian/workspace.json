@@ -62,10 +62,14 @@
             "id": "956959ea9baf8a13",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "overthewire/natas/natas-08.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "natas-08"
             }
           }
         ]
@@ -238,6 +242,9 @@
   },
   "active": "956959ea9baf8a13",
   "lastOpenFiles": [
+    "overthewire/natas/attachments/natas8-granted.png.png",
+    "overthewire/natas/attachments/natas8-source.png.png",
+    "overthewire/natas/attachments",
     "Hello Cyber World! I'm here to secure you..md",
     "attachments/Pasted image 20261205012954.png",
     "attachments/Pasted image 20261205012652.png",
