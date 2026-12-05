@@ -1,2 +1,2 @@
 ## OverTheWire
-- [Natas](overthewire/natas/)
+- [Natas](cyse-lab/overthewire/natas/)
