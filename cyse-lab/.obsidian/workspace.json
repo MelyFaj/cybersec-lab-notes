@@ -6,7 +6,7 @@
       {
         "id": "356d349d485de898",
         "type": "tabs",
-        "dimension": 47.78761061946903,
+        "dimension": 47.78761061946902,
         "children": [
           {
             "id": "31213e1180bd75aa",
@@ -42,12 +42,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab-Templates.md",
-                "mode": "source",
+                "file": "Hello Cyber World! I'm here to secure you..md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab-Templates"
+              "title": "Hello Cyber World! I'm here to secure you."
             }
           }
         ],
@@ -236,9 +236,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f4e57c4e9deaf3b1",
+  "active": "956959ea9baf8a13",
   "lastOpenFiles": [
     "Hello Cyber World! I'm here to secure you..md",
+    "attachments/Pasted image 20261205012954.png",
+    "attachments/Pasted image 20261205012652.png",
+    "attachments",
     "Lab-Templates.md",
     "Templates",
     "Pasted image 20261205010633.png",
