@@ -43,8 +43,8 @@ $ echo 3d3d516343746d4d6d6c315669563362 | xxd -r -p | rev | base64 -d
 Submitting `<secret>` in the form returns the natas9 password.
 
 ## 3. Evidence
-![](natas8-source.png.png)
-![](natas8-granted.png.png)
+![](attachemnts/natas8-source.png.png)
+![](attachemnts/natas8-granted.png.png)
 
 ## 4. Detection & Fix
 - **How to detect:** Nothing unusual shows in server logs, since this is normal form usage. The weakness is in the design: anyone who can read the source can reverse the encoding.
